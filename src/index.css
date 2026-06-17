@@ -1,0 +1,26 @@
+@import "tailwindcss";
+/* button {
+  cursor: pointer;
+  user-select: none;
+  border: 1px solid buttonborder;
+  background-color: buttonface;
+  color: buttontext;
+  padding: 2px 6px;
+  border-radius: 3px;
+  font-family: inherit;
+  font-size: inherit;
+}
+
+button:hover {
+  background-color: #f0f0f0;
+}
+
+button:active {
+  transform: scale(0.98);
+  opacity: 0.9;
+}
+
+button:focus {
+  outline: 2px solid #5B7FFF;
+  outline-offset: 2px;
+} */
